@@ -111,10 +111,10 @@ const Hero = () => {
                 </p>
                 <div className='hidden md:block'>
                     <div className='flex flex-col sm:flex-row gap-4 mt-2 mt-10'>
-                        <button className='flex items-center justify-center gap-2 py-3 px-8 cursor-pointer rounded-2xl bg-gradient-to-r from-blue-600 to-blue-700 text-white font-bold text-lg hover:from-blue-700 hover:to-blue-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1'>
+                        <Link href="https://singingfiles.com/show.php?l=0&u=2475952&id=69083" className='flex items-center justify-center gap-2 py-3 px-8 cursor-pointer rounded-2xl bg-gradient-to-r from-blue-600 to-blue-700 text-white font-bold text-lg hover:from-blue-700 hover:to-blue-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1'>
                             <span>🎯 Claim Your Card</span>
                             <span className='text-lg'>→</span>
-                        </button>
+                        </Link>
 
                     </div>
                 </div>
